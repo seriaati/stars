@@ -153,6 +153,7 @@
 - [cryptomator/cryptomator](https://github.com/cryptomator/cryptomator) - Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for your cloud storage, ensuring privacy and control over your data.
 - [LouBii/OneAccount](https://github.com/LouBii/OneAccount) - 一款简约风格的记账app
 - [Frontrooms/3.0-GC](https://github.com/Frontrooms/3.0-GC) - 
+- [cpinitiative/ide](https://github.com/cpinitiative/ide) - A realtime collaborative IDE with code execution, intellisense, mobile support, and built-in USACO submissions.
 - [cabaletta/baritone](https://github.com/cabaletta/baritone) - google maps for block game
 - [jagrosh/MusicBot](https://github.com/jagrosh/MusicBot) - 🎶 A Discord music bot that's easy to set up and run yourself!
 
@@ -416,7 +417,6 @@
 ## Svelte 
 
 - [imputnet/cobalt](https://github.com/imputnet/cobalt) - best way to save what you love
-- [cpinitiative/ide](https://github.com/cpinitiative/ide) - A realtime collaborative IDE with code execution, intellisense, mobile support, and built-in USACO submissions.
 
 ## TypeScript 
 
